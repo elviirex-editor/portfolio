@@ -1,5 +1,6 @@
 // Edita esta lista para añadir tus proyectos. La miniatura se obtiene del ID de YouTube.
 const projects = [
+  { title: 'Nos vamos de puente', category: 'Vlog', videoUrl: 'https://youtu.be/tqIp7aSKMhA?si=wYKyKdFcrA_RTLMP' },
   { title: 'Cumplí el sueño de mi madre...', category: 'Vlog', videoUrl: 'https://youtu.be/hzauafxzwnw?si=GXKxYDnAv6lwiqAE' },
   { title: 'Me han baneado de youtube por esto...', category: 'Otros', videoUrl: 'https://youtu.be/QYzhb2Hsk4M?si=oiJvHb0Nj2r2ZEBT' },
   { title: 'La mejor configuración de fortnite para nintendo switch', category: 'Gameplay', videoUrl: 'https://youtu.be/9ErPH0cJTns?si=kCK_-Ob8hTO32bdf' },
